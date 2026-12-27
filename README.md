@@ -53,8 +53,10 @@ LogP was the most important descriptor, followed by molecular weight. This makes
 - Test on a different solubility dataset
 
 ## ▶️ How to Run
-`pip install -r requirements.txt`
-`python solubility_model.py`
+```
+pip install -r requirements.txt
+python solubility_model.py
+```
 
 ## 🧠 What I Learned
 - How to convert chemical structures into numerical descriptors using RDKit
